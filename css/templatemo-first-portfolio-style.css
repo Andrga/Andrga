@@ -2133,3 +2133,405 @@ html[lang="es"] .lang-toggle .lang-es {
   flex: 0 0 112px;
   min-width: 0;
 }
+
+/*=======================================
+  ACCESSIBLE CONTRAST (WCAG 2.1 AA)
+  Same teal hue, slightly deeper, so every text/background pair reaches
+  at least 4.5:1 (normal text) or 3:1 (large text).
+=======================================*/
+:root {
+  --page-green: #2b7568;        /* page background: white text 5.5:1 */
+  --page-green-dark: #2c7266;   /* teal text on cream panels: 4.9:1 */
+  --page-green-deep: #1b4a42;   /* titles, buttons: white text 10:1 */
+  --secondary-color: #1f6b5e;   /* accent text on cream: 5.5:1 */
+  --p-color: #4f5054;           /* body text on cream: 7:1, on chips 5.4:1 */
+}
+
+body {
+  background: linear-gradient(180deg, var(--page-green) 0%, #276b5f 100%) fixed;
+}
+
+/* text that sits directly on the green page: pure white */
+.navbar-brand,
+.navbar-brand:hover,
+.navbar-nav .nav-link,
+.hero-sub,
+.games-intro,
+.games-intro strong,
+.games-more a,
+.site-footer,
+.site-footer a,
+.copyright-text-wrap p,
+.lang-toggle span,
+.navbar .custom-btn {
+  color: #ffffff;
+}
+
+.navbar .custom-btn,
+.lang-toggle {
+  border-color: #ffffff;
+}
+
+.navbar-nav .nav-link.active::after,
+.navbar-nav .nav-link:hover::after {
+  background: #ffffff;
+}
+
+/* accent text on cream panels */
+.hero h2,
+.projects-tag,
+.game-row--featured .game-ctx,
+.timeline-date,
+.game-year {
+  color: var(--secondary-color);
+}
+
+/* floating labels / placeholders in the contact form */
+.custom-form .form-floating > label {
+  color: var(--p-color);
+}
+
+/* visible keyboard focus everywhere */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+.projects-media:focus-visible {
+  outline: 3px solid #ffd166;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px rgba(0, 0, 0, 0.35);
+}
+
+/* collapsed menu (tablet / mobile) keeps dark text on the cream bar */
+@media screen and (max-width: 991px) {
+  .navbar-brand,
+  .navbar-brand:hover,
+  .navbar-nav .nav-link,
+  .navbar-nav .nav-link.active,
+  .navbar-nav .nav-link:hover {
+    color: var(--dark-color);
+  }
+
+  .navbar .custom-btn,
+  .lang-toggle span {
+    color: var(--page-green-deep);
+  }
+
+  .navbar .custom-btn,
+  .lang-toggle {
+    border-color: var(--page-green-deep);
+  }
+
+  html:not([lang="es"]) .lang-toggle .lang-en,
+  html[lang="es"] .lang-toggle .lang-es {
+    color: #ffffff;
+  }
+}
+
+/*=======================================
+  AMBER ACCENT
+  Warm complement to the teal page. Amber surfaces always carry
+  near-black text (#1d1d1d on #f2b33d = 9:1).
+=======================================*/
+:root {
+  --accent: #f2b33d;
+  --accent-hover: #ffc75a;
+  --accent-edge: #c98a14;
+  --accent-ink: #1d1d1d;
+}
+
+/* section title boxes */
+.section-title-wrap {
+  background: var(--accent);
+}
+
+.section-title-wrap h2,
+.section-title-wrap h2.text-white,
+.section-title-wrap i {
+  color: var(--accent-ink) !important;
+}
+
+/* solid buttons and badges */
+.custom-btn,
+.custom-link,
+.game-play,
+.projects-link-solid,
+.featured-badge,
+.custom-form button[type="submit"] {
+  background: var(--accent);
+  background-color: var(--accent);
+  border: 1px solid var(--accent-edge);
+  color: var(--accent-ink);
+}
+
+.custom-btn:hover,
+.custom-link:hover,
+.game-play:hover,
+.projects-link-solid:hover,
+.custom-form button[type="submit"]:hover,
+.custom-form button[type="submit"]:focus {
+  background: var(--accent-hover);
+  background-color: var(--accent-hover);
+  border-color: var(--accent-edge);
+  color: var(--accent-ink);
+}
+
+/* outline links on cream cards keep dark text, turn amber on hover */
+.projects-link {
+  border-color: var(--page-green-deep);
+  color: var(--page-green-deep);
+}
+
+.projects-link:hover {
+  background: var(--accent);
+  border-color: var(--accent-edge);
+  color: var(--accent-ink);
+}
+
+/* hero secondary buttons stay cream */
+.hero .custom-btn-outline {
+  background: var(--white-color);
+  border-color: var(--white-color);
+  color: var(--page-green-deep);
+}
+
+.hero .custom-btn-outline:hover {
+  background: var(--accent);
+  border-color: var(--accent-edge);
+  color: var(--accent-ink);
+}
+
+/* navbar CV button stays outlined white on the green page */
+.navbar .custom-btn {
+  background: transparent;
+  border: 2px solid #ffffff;
+  color: #ffffff;
+}
+
+.navbar .custom-btn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+/* highlighted cards and rows */
+.projects-thumb:hover,
+.projects-thumb--featured,
+.game-row:hover,
+.game-row--featured {
+  border-color: var(--accent);
+}
+
+.is-sticky .navbar-nav .nav-link.active,
+.is-sticky .navbar-nav .nav-link:hover {
+  color: var(--accent);
+}
+
+/* contact fields: stay cream on hover/focus (the template made them
+   transparent, which put dark text on the green page) */
+.custom-form .form-control:hover,
+.custom-form .form-control:focus {
+  background: var(--white-color);
+  border-color: var(--accent);
+  color: var(--dark-color);
+  box-shadow: 0 0 0 4px rgba(242, 179, 61, 0.35);
+}
+
+.custom-form .form-floating > .form-control:focus ~ label,
+.custom-form .form-floating > .form-control:not(:placeholder-shown) ~ label {
+  color: var(--p-color);
+}
+
+/* keyboard focus: white ring + dark halo, distinct from the amber */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+.projects-media:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px rgba(0, 0, 0, 0.45);
+}
+
+/* collapsed menu (cream bar): CV button outlined dark green */
+@media screen and (max-width: 991px) {
+  .navbar .custom-btn {
+    border-color: var(--page-green-deep);
+    color: var(--page-green-deep);
+  }
+}
+
+/*=======================================
+  BLUE ACCENT (replaces amber; amber stays only on the featured
+  Chavales Engine card outline)
+  - soft:  #cde7ee with #10313a text (10.7:1) for title boxes / hero CTA
+  - solid: #2d6a8a with white text (5.9:1) for buttons on cream cards
+=======================================*/
+:root {
+  --blue-soft: #cde7ee;
+  --blue-soft-hover: #e2f2f6;
+  --blue-ink: #10313a;
+  --blue: #2d6a8a;
+  --blue-hover: #24576f;
+}
+
+/* section title boxes */
+.section-title-wrap {
+  background: var(--blue-soft);
+}
+
+.section-title-wrap h2,
+.section-title-wrap h2.text-white,
+.section-title-wrap i {
+  color: var(--blue-ink) !important;
+}
+
+/* solid buttons on cream panels + badge */
+.custom-btn,
+.game-play,
+.projects-link-solid,
+.featured-badge,
+.custom-form button[type="submit"] {
+  background: var(--blue);
+  background-color: var(--blue);
+  border: 1px solid var(--blue);
+  color: #ffffff;
+}
+
+.custom-btn:hover,
+.game-play:hover,
+.projects-link-solid:hover,
+.custom-form button[type="submit"]:hover,
+.custom-form button[type="submit"]:focus {
+  background: var(--blue-hover);
+  background-color: var(--blue-hover);
+  border-color: var(--blue-hover);
+  color: #ffffff;
+}
+
+/* hero primary CTA sits on the green page: soft blue */
+.custom-link {
+  background: var(--blue-soft);
+  background-color: var(--blue-soft);
+  border: 1px solid var(--blue-soft);
+  color: var(--blue-ink);
+}
+
+.custom-link:hover {
+  background: var(--blue-soft-hover);
+  background-color: var(--blue-soft-hover);
+  border-color: var(--blue-soft-hover);
+  color: var(--blue-ink);
+}
+
+/* outline links and hero secondary buttons: blue on hover */
+.projects-link:hover,
+.hero .custom-btn-outline:hover {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #ffffff;
+}
+
+.navbar .custom-btn:hover {
+  background: var(--blue-soft);
+  border-color: var(--blue-soft);
+  color: var(--blue-ink);
+}
+
+/* highlighted cards and rows */
+.projects-thumb:hover,
+.game-row:hover,
+.game-row--featured {
+  border-color: var(--blue);
+}
+
+/* amber is kept only for the featured Chavales Engine card */
+.projects-thumb--featured,
+.projects-thumb--featured:hover {
+  border-color: var(--accent);
+}
+
+.is-sticky .navbar-nav .nav-link.active,
+.is-sticky .navbar-nav .nav-link:hover {
+  color: var(--blue-soft);
+}
+
+/* contact fields */
+.custom-form .form-control:hover,
+.custom-form .form-control:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 4px rgba(45, 106, 138, 0.3);
+}
+
+/* collapsed menu (cream bar) */
+@media screen and (max-width: 991px) {
+  .navbar .custom-btn {
+    background: transparent;
+    border-color: var(--page-green-deep);
+    color: var(--page-green-deep);
+  }
+}
+
+/* amber kept for the featured project and its game (TIRABOLAS) */
+.featured-badge {
+  background: var(--accent);
+  background-color: var(--accent);
+  border-color: var(--accent-edge);
+  color: var(--accent-ink);
+}
+
+.game-row--featured,
+.game-row--featured:hover {
+  border-color: var(--accent);
+}
+
+/* footer credits: keep the separators readable when they wrap on mobile */
+.copyright-text-wrap p {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 0;
+}
+
+@media screen and (max-width: 575px) {
+  .copyright-text {
+    border-right: 0;
+    margin-right: 0;
+    padding-right: 0;
+    width: 100%;
+  }
+}
+
+/*---------------------------------------
+  TIGHTER SECTION SPACING
+  The template used 120px top + 120px bottom (240px between sections)
+  and a full-screen hero; this halves the gaps.
+-----------------------------------------*/
+.section-padding {
+  padding-top: 56px;
+  padding-bottom: 56px;
+}
+
+@media screen and (min-width: 992px) {
+  .hero {
+    min-height: 0;
+    padding-top: 150px;
+    padding-bottom: 72px;
+  }
+}
+
+/* skills: the template added an extra 48px between title and cards */
+.services .row.pt-lg-5 {
+  padding-top: 0 !important;
+}
+
+@media screen and (max-width: 991px) {
+  .section-padding {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .hero {
+    padding-bottom: 56px;
+  }
+}
