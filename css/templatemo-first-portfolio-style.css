@@ -1316,3 +1316,466 @@ strong {
     min-width: 150px;
   }
 }
+
+
+/*---------------------------------------
+  PROJECT CARDS (compact) + DETAILS MODAL
+-----------------------------------------*/
+.projects .projects-thumb {
+  display: flex;
+  flex-direction: column;
+  height: calc(100% - 24px);
+  margin-top: 0;
+  margin-bottom: 24px;
+  padding: 0;
+}
+
+.projects-media {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: var(--dark-color);
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.projects .projects-image,
+.projects .projects-thumb:hover .projects-image,
+.projects .projects-thumb.card-hover-active .projects-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  transform: none;
+  transition: transform ease 0.4s;
+}
+
+.projects .projects-thumb:hover .projects-image,
+.projects .projects-thumb.card-hover-active .projects-image {
+  transform: scale(1.05);
+}
+
+.projects .projects-info {
+  padding: 20px 22px 0 22px;
+}
+
+.projects .projects-title {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.projects-desc {
+  font-size: 15px;
+  line-height: 1.45;
+  margin-bottom: 12px;
+}
+
+.projects-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.projects-chip {
+  font-size: 12px;
+  font-weight: var(--font-weight-medium);
+  padding: 2px 10px;
+  border-radius: 100px;
+  background: var(--white-color);
+  color: var(--p-color);
+}
+
+.projects-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding: 16px 22px 22px 22px;
+}
+
+.projects-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: var(--font-weight-medium);
+  padding: 5px 14px;
+  border: 2px solid var(--secondary-color);
+  border-radius: 100px;
+  background: transparent;
+  color: var(--secondary-color);
+  transition: all 0.3s;
+}
+
+.projects-link:hover,
+.projects-link-solid {
+  background: var(--secondary-color);
+  color: var(--white-color);
+}
+
+.projects-link-solid:hover {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.projects-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: var(--white-color);
+  font-size: 56px;
+}
+
+/* Details modal */
+.project-modal .modal-content {
+  background: var(--white-color);
+  border: 0;
+  border-radius: var(--border-radius-medium);
+}
+
+.project-modal .modal-header {
+  border-bottom: 0;
+  padding: 24px 28px 8px 28px;
+}
+
+.project-modal .modal-title {
+  margin-bottom: 0;
+}
+
+.project-modal .modal-body {
+  padding: 8px 28px 28px 28px;
+}
+
+.project-modal-media {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: var(--dark-color);
+  border-radius: var(--border-radius-small);
+}
+
+.project-modal .projects-links {
+  padding: 0;
+}
+
+.projects-highlights {
+  padding-left: 18px;
+  margin-bottom: 12px;
+}
+
+.projects-highlights li {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--p-color);
+  margin-bottom: 4px;
+}
+
+.projects-team {
+  font-size: 14px;
+  font-weight: var(--font-weight-medium);
+  color: var(--secondary-color);
+}
+
+/* Hero CV button */
+.custom-btn-outline {
+  background: transparent;
+  border: 2px solid var(--secondary-color);
+  color: var(--secondary-color);
+}
+
+.custom-btn-outline:hover {
+  background: var(--secondary-color);
+  color: var(--white-color);
+}
+
+.hero .custom-btn-outline {
+  background: var(--white-color);
+  border-color: var(--white-color);
+  color: var(--primary-color);
+}
+
+.hero .custom-btn-outline:hover {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+  color: var(--white-color);
+}
+
+/* Hero subtitle */
+.hero-sub {
+  color: var(--white-color);
+  font-size: 18px;
+  font-weight: var(--font-weight-medium);
+}
+
+/* Role line on project cards / modal */
+.projects-role-line {
+  font-size: 13px;
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+  margin-bottom: 6px;
+}
+
+.projects-role {
+  margin-bottom: 4px;
+}
+
+/* Experience timeline (matches Education card) */
+.timeline-item {
+  display: flex;
+  gap: 20px;
+}
+
+.timeline-item + .timeline-item {
+  margin-top: 20px;
+}
+
+.timeline-date {
+  min-width: 100px;
+  color: #26786a;
+  font-weight: bold;
+}
+
+.project-modal .projects-chip {
+  background: var(--section-bg-color);
+}
+
+
+/*---------------------------------------
+  LANGUAGE SWITCH (EN / ES)
+-----------------------------------------*/
+html[lang="es"] [data-lang="en"],
+html:not([lang="es"]) [data-lang="es"] {
+  display: none !important;
+}
+
+.lang-toggle {
+  display: inline-flex;
+  padding: 0;
+  border: 2px solid var(--secondary-color);
+  border-radius: var(--border-radius-large);
+  background: transparent;
+  overflow: hidden;
+  font-size: var(--menu-font-size);
+  font-weight: var(--font-weight-bold);
+}
+
+.lang-toggle span {
+  padding: 6px 10px;
+  color: var(--secondary-color);
+}
+
+html:not([lang="es"]) .lang-toggle .lang-en,
+html[lang="es"] .lang-toggle .lang-es {
+  background: var(--secondary-color);
+  color: var(--white-color);
+}
+
+/*---------------------------------------
+  HERO STATS
+-----------------------------------------*/
+.hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0 0 28px;
+  padding: 0;
+  list-style: none;
+}
+
+.hero-stats li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px 8px 10px;
+  background: var(--white-color);
+  border-radius: var(--border-radius-large);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, .175);
+}
+
+.hero-stats b {
+  display: inline-grid;
+  place-items: center;
+  min-width: 40px;
+  height: 40px;
+  padding: 0 8px;
+  border-radius: var(--border-radius-large);
+  background: var(--primary-color);
+  color: var(--white-color);
+  font-size: 18px;
+}
+
+.hero-stats span {
+  max-width: 150px;
+  color: var(--dark-color);
+  font-size: 14px;
+  font-weight: var(--font-weight-medium);
+  line-height: 1.2;
+}
+
+/*---------------------------------------
+  FEATURED PROJECT
+-----------------------------------------*/
+.projects-thumb--featured {
+  border-color: var(--secondary-color);
+}
+
+.featured-badge {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 1px 8px;
+  border-radius: var(--border-radius-large);
+  background: var(--secondary-color);
+  color: var(--white-color);
+}
+
+/*---------------------------------------
+  GAMES LIST
+-----------------------------------------*/
+.games-section {
+  border-top: 1px solid var(--border-color);
+}
+
+.games-intro {
+  max-width: 720px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.games-list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.game-row {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) minmax(0, 0.9fr) auto;
+  gap: 16px;
+  align-items: center;
+  padding: 14px 20px;
+  background: var(--section-bg-color);
+  border: 2px solid transparent;
+  border-radius: var(--border-radius-medium);
+  transition: all 0.3s;
+}
+
+.game-row:hover {
+  border-color: var(--secondary-color);
+}
+
+.game-row--featured {
+  border-color: var(--secondary-color);
+  background: var(--white-color);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, .1);
+}
+
+.game-year {
+  color: var(--primary-color);
+  font-weight: var(--font-weight-bold);
+}
+
+.game-main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.game-title {
+  color: var(--dark-color);
+  font-weight: var(--font-weight-bold);
+}
+
+.game-title:hover {
+  color: var(--secondary-color);
+}
+
+.game-main small,
+.game-ctx {
+  color: var(--p-color);
+  font-size: 14px;
+}
+
+.game-row--featured .game-ctx {
+  color: var(--secondary-color);
+  font-weight: var(--font-weight-bold);
+}
+
+.game-play {
+  padding: 6px 16px;
+  font-size: 14px;
+}
+
+.games-more {
+  margin: 24px 0 0;
+  text-align: right;
+  font-weight: var(--font-weight-medium);
+}
+
+@media screen and (max-width: 767px) {
+  .game-row {
+    grid-template-columns: 52px minmax(0, 1fr) auto;
+    gap: 4px 12px;
+    padding: 12px 14px;
+  }
+
+  .game-ctx {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .game-play {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+  }
+}
+
+/* Mobile: keep the brand inside the viewport (it overflowed the page before) */
+@media screen and (max-width: 575px) {
+  .navbar-brand {
+    font-size: 20px;
+    white-space: normal;
+    max-width: 50%;
+    line-height: 1.2;
+  }
+
+  .navbar .custom-btn {
+    padding: 6px 12px;
+  }
+}
+
+/* Mobile/tablet hero: show the photo above the text instead of absolutely
+   positioned over it (it covered the headline/stats on small screens) */
+@media screen and (max-width: 991px) {
+  .hero .row > .position-relative {
+    order: -1;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 24px;
+  }
+
+  .hero .hero-image-wrap {
+    display: none;
+  }
+
+  .hero .hero-image {
+    position: static !important;
+    top: auto !important;
+    left: auto !important;
+    width: 170px;
+    height: 170px;
+    min-width: 0;
+    border: 6px solid var(--white-color);
+    border-radius: 100%;
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, .175);
+  }
+
+  .hero .hero-text {
+    top: 0;
+  }
+}
