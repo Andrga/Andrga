@@ -1575,48 +1575,6 @@ html[lang="es"] .lang-toggle .lang-es {
 }
 
 /*---------------------------------------
-  HERO STATS
------------------------------------------*/
-.hero-stats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin: 0 0 28px;
-  padding: 0;
-  list-style: none;
-}
-
-.hero-stats li {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 8px 16px 8px 10px;
-  background: var(--white-color);
-  border-radius: var(--border-radius-large);
-  box-shadow: 0 1rem 3rem rgba(0, 0, 0, .175);
-}
-
-.hero-stats b {
-  display: inline-grid;
-  place-items: center;
-  min-width: 40px;
-  height: 40px;
-  padding: 0 8px;
-  border-radius: var(--border-radius-large);
-  background: var(--primary-color);
-  color: var(--white-color);
-  font-size: 18px;
-}
-
-.hero-stats span {
-  max-width: 150px;
-  color: var(--dark-color);
-  font-size: 14px;
-  font-weight: var(--font-weight-medium);
-  line-height: 1.2;
-}
-
-/*---------------------------------------
   FEATURED PROJECT
 -----------------------------------------*/
 .projects-thumb--featured {
@@ -1778,4 +1736,394 @@ html[lang="es"] .lang-toggle .lang-es {
   .hero .hero-text {
     top: 0;
   }
+}
+
+
+/*=======================================
+  GREEN THEME
+  The hero green fills the whole page, with the interactive constellation
+  (js/constellation.js) behind every section. Panels and cards become
+  light "paper" on top of it.
+=======================================*/
+:root {
+  --page-green: #409e8f;
+  --page-green-dark: #2c7266;
+  --page-green-deep: #235c52;
+}
+
+body {
+  background: linear-gradient(180deg, var(--page-green) 0%, #3a9284 100%) fixed;
+}
+
+.bg-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+main,
+.site-footer,
+.navbar {
+  position: relative;
+  z-index: 1;
+}
+
+.navbar {
+  position: absolute;
+  z-index: 9;
+}
+
+/* sections are transparent so the stars show through */
+.hero,
+.about,
+.services,
+.projects,
+.contact,
+.games-section,
+.featured {
+  background: transparent;
+  border-top: 0;
+}
+
+/* sticky menu: dark green bar instead of white */
+.is-sticky,
+.is-sticky .navbar .container {
+  background: var(--page-green-deep);
+}
+
+.is-sticky .navbar-brand,
+.is-sticky .navbar-brand:hover,
+.is-sticky .navbar-nav .nav-link {
+  color: var(--white-color);
+}
+
+.is-sticky .navbar-nav .nav-link.active,
+.is-sticky .navbar-nav .nav-link:hover {
+  color: #ffd9a0;
+}
+
+/* section title boxes: deeper green so they stand out from the page */
+.section-title-wrap {
+  background: var(--page-green-deep);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, .15);
+}
+
+.section-title-wrap i {
+  color: var(--white-color);
+}
+
+/* light panels on the green page */
+.projects-thumb,
+.services-thumb,
+.contact-info,
+.game-row {
+  background: var(--white-color);
+}
+
+.projects-thumb {
+  border-color: transparent;
+}
+
+.projects-thumb:hover,
+.projects-thumb--featured {
+  border-color: var(--page-green-deep);
+}
+
+.projects-chip {
+  background: var(--section-bg-color);
+}
+
+.profile-thumb,
+.about-thumb {
+  background: var(--white-color);
+  border: 0;
+  border-radius: var(--border-radius-medium);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, .12);
+}
+
+.about-thumb {
+  padding: 30px;
+}
+
+.profile-title h4,
+.about-thumb h3 {
+  color: var(--dark-color);
+}
+
+.timeline-date,
+.game-year {
+  color: var(--page-green-dark);
+}
+
+.game-row--featured {
+  border-color: var(--page-green-deep);
+}
+
+.game-row--featured .game-ctx {
+  color: var(--page-green-dark);
+}
+
+/* text placed directly on the green page */
+.games-intro,
+.games-intro strong,
+.games-more a,
+.hero-sub {
+  color: var(--white-color);
+}
+
+.games-more a:hover {
+  color: #ffd9a0;
+}
+
+/* green buttons would vanish on green panels: use the deep green */
+.custom-btn,
+.game-play,
+.projects-link-solid,
+.featured-badge {
+  background: var(--page-green-deep);
+  border-color: var(--page-green-deep);
+}
+
+.projects-link {
+  border-color: var(--page-green-deep);
+  color: var(--page-green-deep);
+}
+
+.projects-link:hover,
+.projects-link-solid {
+  background: var(--page-green-deep);
+  color: var(--white-color);
+}
+
+.custom-link {
+  background-color: var(--primary-color);
+}
+
+.navbar .custom-btn {
+  background: transparent;
+  border-color: var(--white-color);
+}
+
+.navbar .custom-btn:hover {
+  background: var(--white-color);
+  color: var(--page-green-deep);
+}
+
+.hero .custom-btn-outline {
+  background: var(--white-color);
+  border-color: var(--white-color);
+  color: var(--page-green-deep);
+}
+
+/* language toggle on green */
+.lang-toggle {
+  border-color: var(--white-color);
+}
+
+.lang-toggle span {
+  color: var(--white-color);
+}
+
+html:not([lang="es"]) .lang-toggle .lang-en,
+html[lang="es"] .lang-toggle .lang-es {
+  background: var(--white-color);
+  color: var(--page-green-deep);
+}
+
+/* contact form and footer on green */
+.custom-form .form-control {
+  border-color: transparent;
+}
+
+.custom-form button[type="submit"] {
+  background: var(--page-green-deep);
+  border-color: var(--page-green-deep);
+  color: var(--white-color);
+}
+
+.custom-form button[type="submit"]:hover {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.site-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  color: var(--white-color);
+}
+
+.site-footer a,
+.copyright-text-wrap p {
+  color: var(--white-color);
+}
+
+.copyright-text {
+  border-right-color: rgba(255, 255, 255, 0.35);
+}
+
+/*---------------------------------------
+  HERO SIZING (fixes overlap at medium widths)
+  The template forced the hero to 60vh, so on ~1000px-wide windows its
+  content grew taller than the box and slid under the menu.
+-----------------------------------------*/
+@media screen and (min-width: 992px) {
+  .hero {
+    height: auto;
+    min-height: 100vh;
+    padding-top: 150px;
+    padding-bottom: 110px;
+  }
+
+  .hero-text {
+    top: 0;
+  }
+}
+
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+  .hero-title {
+    font-size: 52px;
+  }
+
+  .hero h2 {
+    font-size: 24px;
+  }
+
+  .hero-image-wrap,
+  .hero-image {
+    width: 300px;
+    height: 300px;
+  }
+
+  .hero-image-wrap {
+    top: 0;
+  }
+
+  .hero-image {
+    top: 20px;
+    left: 8%;
+  }
+
+  /* compact menu so everything fits on one line */
+  .navbar-brand {
+    font-size: 20px;
+  }
+
+  .navbar-nav.ms-lg-5 {
+    margin-left: 1rem !important;
+  }
+
+  .navbar-expand-lg .navbar-nav .nav-link {
+    padding-right: 0;
+    padding-left: 0;
+    margin-right: 9px;
+    margin-left: 9px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .navbar .container {
+    max-width: 100%;
+  }
+
+  .navbar .custom-btn {
+    padding: 6px 14px;
+    font-size: 14px;
+  }
+
+  .lang-toggle {
+    margin-right: 8px !important;
+  }
+}
+
+/* active / hover menu link: the template used green, invisible on green */
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover {
+  color: var(--white-color);
+}
+
+.navbar-nav .nav-link.active::after,
+.navbar-nav .nav-link:hover::after {
+  background: var(--white-color);
+}
+
+/* collapsed menu (tablet / mobile): the template's bar is cream, so the
+   toggle and CV button go back to green, and the brand fits on one line */
+@media screen and (max-width: 991px) {
+  .navbar-brand,
+  .navbar-brand:hover {
+    font-size: 26px;
+  }
+
+  .navbar .custom-btn {
+    background: transparent;
+    border-color: var(--page-green-deep);
+    color: var(--page-green-deep);
+  }
+
+  .lang-toggle {
+    border-color: var(--page-green-deep);
+  }
+
+  .lang-toggle span {
+    color: var(--page-green-deep);
+  }
+
+  html:not([lang="es"]) .lang-toggle .lang-en,
+  html[lang="es"] .lang-toggle .lang-es {
+    background: var(--page-green-deep);
+    color: var(--white-color);
+  }
+
+  .navbar-nav .nav-link,
+  .navbar-nav .nav-link.active,
+  .navbar-nav .nav-link:hover {
+    color: var(--dark-color);
+  }
+
+  .navbar-nav .nav-link.active::after,
+  .navbar-nav .nav-link:hover::after {
+    background: var(--page-green-deep);
+  }
+
+  .hero {
+    padding-top: 170px;
+  }
+}
+
+@media screen and (max-width: 575px) {
+  .navbar-brand,
+  .navbar-brand:hover {
+    font-size: 20px;
+  }
+
+  .hero {
+    padding-top: 140px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .navbar-brand,
+  .navbar-brand:hover {
+    color: var(--white-color);
+  }
+
+  .navbar .custom-btn {
+    white-space: nowrap;
+  }
+}
+
+.profile-body {
+  padding: 20px 30px 24px;
+}
+
+.hero,
+.about,
+.services,
+.projects,
+.contact,
+.games-section,
+.featured {
+  border-bottom: 0;
 }
