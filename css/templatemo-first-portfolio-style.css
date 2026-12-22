@@ -2127,3 +2127,9 @@ html[lang="es"] .lang-toggle .lang-es {
 .featured {
   border-bottom: 0;
 }
+
+/* fixed-width date column so every timeline row lines up */
+.timeline-date {
+  flex: 0 0 112px;
+  min-width: 0;
+}
