@@ -17,6 +17,7 @@
 - 🎓 **Video Game Development** (Software Engineering) student at **Complutense University of Madrid**, graduating in 2027.
 - 💼 Software development intern at **Afronta Quality Solutions**, working in **C** with Linux virtual machines and Windows.
 - ⚙️ Into **low-level engine development** and **custom tools** that bridge the gap between design and code.
+- 🕹️ Built a **PC/PS5 platform abstraction layer** using the **PS5 dev kit** in a university course.
 - 🎮 **8 games released** on itch.io, most of them made at game jams (Global Game Jam, ComJamOn, Scream Jam).
 - 🌍 Spanish (native) · English B2
 
@@ -101,6 +102,7 @@
 ![Ogre](https://img.shields.io/badge/Ogre3D-6C4F3D?style=flat-square)
 ![PhysX](https://img.shields.io/badge/PhysX-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![Sol2](https://img.shields.io/badge/Sol2%20(Lua)-2C2D72?style=flat-square)
+![PS5 dev kit](https://img.shields.io/badge/PS5%20dev%20kit-003791?style=flat-square&logo=playstation&logoColor=white)
 
 **Tools**<br>
 ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
