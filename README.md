@@ -12,18 +12,18 @@
 
 ---
 
-## 🧑‍💻 About me
+## About me
 
-- 🎓 **Video Game Development** (Software Engineering) student at **Complutense University of Madrid**, graduating in 2027.
-- 💼 Software development intern at **Afronta Quality Solutions**, working in **C** with Linux virtual machines and Windows.
-- ⚙️ Into **low-level engine development** and **custom tools** that bridge the gap between design and code.
-- 🕹️ Built a **PC/PS5 platform abstraction layer** using the **PS5 dev kit** in a university course.
-- 🎮 **8 games released** on itch.io, most of them made at game jams (Global Game Jam, ComJamOn, Scream Jam).
-- 🌍 Spanish (native) · English B2
+- **Video Game Development** (Software Engineering) student at **Complutense University of Madrid**, graduating in 2027.
+- Software development intern at **Afronta Quality Solutions**, working in **C** with Linux virtual machines and Windows.
+- Into **low-level engine development** and **custom tools** that bridge the gap between design and code.
+- Built a **PC/PS5 platform abstraction layer** using the **PS5 dev kit** in a university course.
+- **8 games released** on itch.io, most of them made at game jams (Global Game Jam, ComJamOn, Scream Jam).
+- Spanish (native) · English B2
 
 ---
 
-## 🚀 Featured projects
+## Featured projects
 
 <table>
   <tr>
@@ -67,7 +67,7 @@
 
 ---
 
-## 🎮 Released games
+## Released games
 
 | Game | Made at | Engine |
 |---|---|---|
@@ -82,7 +82,7 @@
 
 ---
 
-## 🛠️ Tech stack
+## Tech stack
 
 **Languages**<br>
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
