@@ -73,7 +73,7 @@
 |---|---|---|
 | [**TIRABOLAS**](https://nievalon.itch.io/tirabolas) | Built on our Chavales Engine | Chavales Engine (C++) |
 | [**Hoy tocan Las Magnolias**](https://paseriforme.itch.io/hoy-tocan-las-magnolias) | ComJamOn 2026 · Powered by EA | Godot |
-| [**PERSONATUS**](https://alcanciles-con-miopia.itch.io/personatus) | Global Game Jam 2026 | — |
+| [**PERSONATUS**](https://alcanciles-con-miopia.itch.io/personatus) | Global Game Jam 2026 | Godot |
 | [**Inquietud en una noche de verano**](https://alcanciles-con-miopia.itch.io/inquietudenunanochedeverano) | Salchijam 2025 | Godot |
 | [**BURBUJARRONAS**](https://nievalon.itch.io/burbujarronas) | Global Game Jam 2025 | Godot |
 | [**Hello, connect me with...**](https://nievalon.itch.io/hello-connect-me-with) | Scream Jam 2024 | Godot |
